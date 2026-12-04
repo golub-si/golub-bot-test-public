@@ -1,0 +1,17 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  passes:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "This job passes."
+  fails:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "This job fails on purpose."
+          exit 1
