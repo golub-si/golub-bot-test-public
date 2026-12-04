@@ -2,4 +2,4 @@
 
 Test repository for the Golub Bot GitHub connector (GBOT-0219).
 
-Hello from the test repository.
+Hi from the test repository.
